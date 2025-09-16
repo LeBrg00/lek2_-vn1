@@ -1,0 +1,26 @@
+body{
+    background-image: url(img/moorish-pattern_644416-582.jpg);
+}
+h1{
+    color:#a80a0a;
+    background-color: #4c4b4f;
+    text-align: right;
+}
+ul{
+    background-color: darkblue;
+}
+a{
+    color:#a80a0a
+}
+a:hover{
+    color:goldenrod;
+    background-color: khaki;
+}
+a:active{
+    background-color: tomato;
+    color: greenyellow;
+}
+img{
+    height: 400px;
+    width: 400px;
+}
